@@ -1,0 +1,24 @@
+{
+  "backtest_overall": {
+    "pred_seasonal_naive": {
+      "WAPE": 0.4432,
+      "Bias": -0.0336
+    },
+    "pred_ma6": {
+      "WAPE": 0.5889,
+      "Bias": 0.001
+    },
+    "pred_sba": {
+      "WAPE": 0.5582,
+      "Bias": -0.1061
+    },
+    "pred_lgb": {
+      "WAPE": 0.3491,
+      "Bias": -0.0366
+    }
+  },
+  "submission_rows": 58219,
+  "total_forecast_units_p50": 2963438,
+  "total_forecast_units_p90": 3989777,
+  "total_forecast_revenue_p50": 2537371318.24
+}

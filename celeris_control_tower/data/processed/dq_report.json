@@ -1,0 +1,66 @@
+{
+  "train.csv": {
+    "raw_rows": 248248,
+    "clean_rows": 243934,
+    "issues": {
+      "non_canonical_dates_reformatted": 9967,
+      "year_month_disagreed_with_date": 276,
+      "duplicate_record_id_removed": 3682,
+      "duplicate_record_id_rows_involved": 7364,
+      "sku_id_format_standardized": 3683,
+      "product_family_backfilled": 1228,
+      "sku_description_backfilled": 982,
+      "region_labels_standardized": 5912,
+      "sales_channel_standardized": 3683,
+      "customer_names_standardized": 2455,
+      "region_missing_imputed": 942,
+      "units_comma_formatted_fixed": 44,
+      "units_dash_to_nan": 217,
+      "negative_units_flipped": 491,
+      "zero_order_list_price_populated": 35390,
+      "unit_price_outliers_or_currency_fixed": 1961,
+      "units_recovered_from_revenue": 3164,
+      "units_still_missing_dropped": 380,
+      "revenue_reconciled": 1854,
+      "lifecycle_violations_removed": 16,
+      "date_sku_region_collisions_resolved": 472
+    }
+  },
+  "macro_indicators.csv": {
+    "raw_rows": 114,
+    "issues": {
+      "duplicate_dates_removed": 1,
+      "auto_prod_decimal_to_pct_fixed": 12,
+      "pmi_decimal_shift_fixed": 1,
+      "missing_values_interpolated": {
+        "Vehicle_Inventory_Days": 1,
+        "New_Vehicle_Orders_Index": 1,
+        "Industrial_Util_Rate_Pct": 1,
+        "Fuel_Price_Index": 1,
+        "EV_Adoption_Index": 1
+      },
+      "total_missing_interpolated": 5
+    },
+    "clean_rows": 113
+  },
+  "sku_master.csv": {
+    "raw_rows": 601,
+    "clean_rows": 601,
+    "issues": {}
+  },
+  "events_calendar.csv": {
+    "raw_rows": 68,
+    "clean_rows": 68,
+    "issues": {}
+  },
+  "inventory_stockouts.csv": {
+    "raw_rows": 5830,
+    "clean_rows": 5830,
+    "issues": {}
+  },
+  "test.csv": {
+    "raw_rows": 58219,
+    "clean_rows": 58219,
+    "issues": {}
+  }
+}
